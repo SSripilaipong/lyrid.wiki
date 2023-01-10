@@ -1,1 +1,0 @@
-[1. What is Actor Model](./1.-What-is-Actor-Model)
